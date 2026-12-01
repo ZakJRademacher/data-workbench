@@ -10,7 +10,7 @@ The central rule comes from measurement on real data (§5.2): **a match needs co
 
 ## 1. Who it's for and what they need
 
-- **The user:** a bookkeeper, operations lead or freelance analyst (the Upwork client's contractor) closing a month for a store doing tens to a few thousand orders a month.
+- **The user:** a bookkeeper, operations lead or freelance analyst closing a month for a store doing tens to a few thousand orders a month.
 - **What they ask:** "Why doesn't the money in the bank match sales?" "Which orders were never paid, or paid twice?" "Which payouts never reached QuickBooks?" "What's still in transit at month end?"
 - **What they need from the tool:** a tie-out that explains the whole difference, a short exception list with a suggested action for each, and an audit trail they can hand to an accountant.
 
